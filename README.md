@@ -1,8 +1,3 @@
-تمام يا سوندس 💪
-هنا النسخة النهائية الكاملة للـ README مع **Authors مختصرين** وجاهزة للنشر على GitHub:
-
----
-
 # IEEE-CIS Fraud Detection ML Project
 
 A machine learning system developed to detect fraudulent financial transactions using the IEEE-CIS dataset. The project focuses on handling extreme class imbalance and building a robust, production-ready modeling pipeline.
@@ -56,7 +51,7 @@ Evaluation was conducted using stratified validation to preserve class distribut
 
 * **Recall (Fraud Class): 0.96** – Successfully identifies most fraudulent transactions.
 
-> ⚠️ Note: The model prioritizes recall to ensure fraudulent transactions are rarely missed.
+> Note: The model prioritizes recall to ensure fraudulent transactions are rarely missed.
 
 ---
 
